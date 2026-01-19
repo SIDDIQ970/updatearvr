@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+#bottom-ui {
+  position: fixed;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+}
+
+.ui-row {
+  margin: 5px 0;
+}
+
+.ui-btn {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  margin: 5px;
+  font-size: 14px;
+}
+
+.primary {
+  background: #1e90ff;
+  color: white;
+}
+
+.danger {
+  background: #dc143c;
+  color: white;
+}

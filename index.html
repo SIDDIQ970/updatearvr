@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AR Accessory</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+  <style>
+    .ui-btn.active {
+      background: #FFD700;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+
+<body>
+
+<div id="bottom-ui">
+  <div class="ui-row">
+    <button class="ui-btn primary" onclick="selectAsset('model1')">
+      <i class="fas fa-hat-cowboy"></i> Hat
+    </button>
+    <button class="ui-btn primary" onclick="selectAsset('model2')">
+      <i class="fas fa-glasses"></i> Glasses
+    </button>
+    <button class="ui-btn primary" onclick="selectAsset('model3')">
+      <i class="fas fa-gem"></i> Necklace
+    </button>
+  </div>
+
+  <div class="ui-row">
+    <button class="ui-btn danger" onclick="resetAR()">Reset</button>
+    <button class="ui-btn" onclick="takeSnapshot()">Photo</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/addons/p5.sound.min.js"></script>
+<script src="sketch.js"></script>
+</body>
+</html>
